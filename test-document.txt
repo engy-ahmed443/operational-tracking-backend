@@ -1,0 +1,21 @@
+ Operational Incident Report - Pump Station B
+Date: 2026-05-24
+
+Incident Summary:
+The main water pump at Station B failed due to overheating caused by blocked cooling vents.
+The failure resulted in 3 hours of downtime affecting sectors 4, 5, and 6.
+
+Root Cause Analysis:
+The cooling vents were blocked by dust accumulation over a period of 6 months.
+Preventive maintenance schedule was not followed as per ISO 9001 standards.
+The temperature sensor alarm was ignored by the night shift operator.
+
+Corrective Actions:
+1. Replace the damaged pump impeller immediately.
+2. Clean all cooling vents and install protective filters.
+3. Retrain night shift operators on alarm response protocols.
+4. Update preventive maintenance schedule to monthly vent inspection.
+
+Recommendations:
+Install automated temperature monitoring system with SMS alerts.
+Review and update the Standard Operating Procedure for pump maintenance.

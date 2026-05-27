@@ -1,0 +1,340 @@
+=== AI4I FAILURE ANALYSIS ===
+Product L47230 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.9K, Process temp 309.1K, Rotational speed 2861rpm, Torque 4.6Nm, Tool wear 143min.
+Product L47249 (Type: L) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 298.9K, Process temp 309K, Rotational speed 1410rpm, Torque 65.7Nm, Tool wear 191min.
+Product L47257 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 298.8K, Process temp 308.9K, Rotational speed 1455rpm, Torque 41.3Nm, Tool wear 208min.
+Product L47340 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.4K, Process temp 308.2K, Rotational speed 1282rpm, Torque 60.7Nm, Tool wear 216min.
+Product L47341 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.3K, Process temp 308.1K, Rotational speed 1412rpm, Torque 52.3Nm, Tool wear 218min.
+Product L47348 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.4K, Process temp 308.3K, Rotational speed 1433rpm, Torque 62.3Nm, Tool wear 20min.
+Product M15054 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 298.2K, Process temp 308.5K, Rotational speed 2678rpm, Torque 10.7Nm, Tool wear 86min.
+Product M15067 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 298.4K, Process temp 308.7K, Rotational speed 1421rpm, Torque 60.7Nm, Tool wear 119min.
+Product L47422 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.0K, Process temp 308.2K, Rotational speed 1348rpm, Torque 58.8Nm, Tool wear 202min.
+Product L47428 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.0K, Process temp 308.3K, Rotational speed 1362rpm, Torque 56.8Nm, Tool wear 216min.
+Product L47429 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.0K, Process temp 308.3K, Rotational speed 1405rpm, Torque 56.2Nm, Tool wear 218min.
+Product M15119 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 298.1K, Process temp 308.2K, Rotational speed 1420rpm, Torque 63.9Nm, Tool wear 19min.
+Product L47507 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.7K, Process temp 308.5K, Rotational speed 1373rpm, Torque 56.7Nm, Tool wear 203min.
+Product L47560 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 297.5K, Process temp 308.3K, Rotational speed 2564rpm, Torque 12.8Nm, Tool wear 127min.
+Product L47622 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 297.4K, Process temp 308.5K, Rotational speed 1399rpm, Torque 61.5Nm, Tool wear 61min.
+Product L47643 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 297.4K, Process temp 308.7K, Rotational speed 2874rpm, Torque 4.2Nm, Tool wear 118min.
+Product L47766 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.6K, Process temp 309.6K, Rotational speed 1501rpm, Torque 49.8Nm, Tool wear 222min.
+Product L47783 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 297.9K, Process temp 309.8K, Rotational speed 1336rpm, Torque 71.6Nm, Tool wear 31min.
+Product L47926 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 296.8K, Process temp 308.1K, Rotational speed 1289rpm, Torque 62.0Nm, Tool wear 199min.
+Product L48027 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 296.4K, Process temp 307.4K, Rotational speed 2833rpm, Torque 5.6Nm, Tool wear 213min.
+Product M15740 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 295.8K, Process temp 306.3K, Rotational speed 1235rpm, Torque 76.2Nm, Tool wear 89min.
+Product L48083 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 295.7K, Process temp 306.2K, Rotational speed 2270rpm, Torque 14.6Nm, Tool wear 149min.
+Product L48106 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 295.6K, Process temp 306.1K, Rotational speed 1372rpm, Torque 55.6Nm, Tool wear 215min.
+Product M15876 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 296.3K, Process temp 307.2K, Rotational speed 1319rpm, Torque 68.3Nm, Tool wear 24min.
+Product L48265 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.0K, Process temp 307.8K, Rotational speed 1385rpm, Torque 56.4Nm, Tool wear 202min.
+Product H30501 (Type: H) failed. Failure types: Tool Wear Failure. Conditions: Air temp 296.9K, Process temp 307.8K, Rotational speed 1549rpm, Torque 35.8Nm, Tool wear 206min.
+Product L48275 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 296.9K, Process temp 307.5K, Rotational speed 2721rpm, Torque 9.3Nm, Tool wear 18min.
+Product H30537 (Type: H) failed. Failure types: Power Failure. Conditions: Air temp 296.6K, Process temp 307.7K, Rotational speed 1386rpm, Torque 62.3Nm, Tool wear 100min.
+Product M15984 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 296.7K, Process temp 307.8K, Rotational speed 1258rpm, Torque 69.0Nm, Tool wear 105min.
+Product L48324 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 297.0K, Process temp 307.9K, Rotational speed 1296rpm, Torque 69.1Nm, Tool wear 153min.
+Product L48341 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.0K, Process temp 307.8K, Rotational speed 1316rpm, Torque 61.2Nm, Tool wear 200min.
+Product L48342 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 296.9K, Process temp 307.8K, Rotational speed 1400rpm, Torque 57.1Nm, Tool wear 202min.
+Product L48347 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.0K, Process temp 308.1K, Rotational speed 1362rpm, Torque 52.5Nm, Tool wear 213min.
+Product L48464 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.4K, Process temp 309.5K, Rotational speed 2153rpm, Torque 15.3Nm, Tool wear 98min.
+Product M16184 (Type: M) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 298.8K, Process temp 310.1K, Rotational speed 1243rpm, Torque 74.5Nm, Tool wear 194min.
+Product L48514 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.0K, Process temp 310.4K, Rotational speed 1365rpm, Torque 49.1Nm, Tool wear 226min.
+Product L48515 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.0K, Process temp 310.4K, Rotational speed 1371rpm, Torque 53.8Nm, Tool wear 228min.
+Product L48571 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.9K, Process temp 310.2K, Rotational speed 2737rpm, Torque 8.8Nm, Tool wear 142min.
+Product L48599 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.7K, Process temp 309.8K, Rotational speed 1354rpm, Torque 53.3Nm, Tool wear 212min.
+Product H30851 (Type: H) failed. Failure types: . Conditions: Air temp 298.8K, Process temp 309.9K, Rotational speed 1439rpm, Torque 45.2Nm, Tool wear 40min.
+Product M16352 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 298.0K, Process temp 308.7K, Rotational speed 1479rpm, Torque 58.5Nm, Tool wear 176min.
+Product L48676 (Type: L) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 298.0K, Process temp 308.7K, Rotational speed 1268rpm, Torque 69.4Nm, Tool wear 189min.
+Product L48689 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 298.0K, Process temp 308.5K, Rotational speed 1429rpm, Torque 37.7Nm, Tool wear 220min.
+Product L48763 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.2K, Process temp 308.4K, Rotational speed 1310rpm, Torque 61.0Nm, Tool wear 189min.
+Product L48775 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.0K, Process temp 308.2K, Rotational speed 1365rpm, Torque 52.9Nm, Tool wear 218min.
+Product H31096 (Type: H) failed. Failure types: Tool Wear Failure. Conditions: Air temp 297.9K, Process temp 307.4K, Rotational speed 1604rpm, Torque 36.1Nm, Tool wear 225min.
+Product L48943 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 298.2K, Process temp 307.6K, Rotational speed 1511rpm, Torque 31.0Nm, Tool wear 209min.
+Product L48964 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.3K, Process temp 308K, Rotational speed 2886rpm, Torque 3.8Nm, Tool wear 57min.
+Product L48969 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.2K, Process temp 307.9K, Rotational speed 1313rpm, Torque 67.3Nm, Tool wear 67min.
+Product L48988 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.1K, Process temp 307.7K, Rotational speed 2567rpm, Torque 12.8Nm, Tool wear 125min.
+Product L49013 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.8K, Process temp 307.3K, Rotational speed 1327rpm, Torque 61.0Nm, Tool wear 186min.
+Product M16856 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 298.4K, Process temp 308K, Rotational speed 1416rpm, Torque 38.2Nm, Tool wear 198min.
+Product L49195 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.5K, Process temp 308.2K, Rotational speed 1301rpm, Torque 66.3Nm, Tool wear 42min.
+Product L49255 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.5K, Process temp 309.4K, Rotational speed 1390rpm, Torque 58.8Nm, Tool wear 195min.
+Product L49305 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 299.3K, Process temp 308.9K, Rotational speed 1258rpm, Torque 69.4Nm, Tool wear 119min.
+Product M17026 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 299.6K, Process temp 309.2K, Rotational speed 1867rpm, Torque 23.4Nm, Tool wear 225min.
+Product L49413 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 299.5K, Process temp 308.7K, Rotational speed 2549rpm, Torque 13.0Nm, Tool wear 179min.
+Product M17104 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 299.3K, Process temp 308.4K, Rotational speed 1542rpm, Torque 37.5Nm, Tool wear 203min.
+Product L49479 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 299.4K, Process temp 308.7K, Rotational speed 1446rpm, Torque 62.9Nm, Tool wear 134min.
+Product L49511 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.3K, Process temp 308.6K, Rotational speed 1384rpm, Torque 53.6Nm, Tool wear 218min.
+Product L49512 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.2K, Process temp 308.5K, Rotational speed 1378rpm, Torque 50.4Nm, Tool wear 220min.
+Product M17286 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 298.9K, Process temp 308.2K, Rotational speed 1372rpm, Torque 63.6Nm, Tool wear 30min.
+Product L49624 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 299.2K, Process temp 308.6K, Rotational speed 1267rpm, Torque 68.2Nm, Tool wear 76min.
+Product L49674 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.1K, Process temp 308.8K, Rotational speed 1329rpm, Torque 53.6Nm, Tool wear 207min.
+Product L49682 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.2K, Process temp 309K, Rotational speed 1515rpm, Torque 48.9Nm, Tool wear 228min.
+Product L49761 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.2K, Process temp 309.1K, Rotational speed 1345rpm, Torque 60.7Nm, Tool wear 191min.
+Product L49778 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 299.1K, Process temp 308.8K, Rotational speed 1320rpm, Torque 67.5Nm, Tool wear 20min.
+Product M17531 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 299.7K, Process temp 309.3K, Rotational speed 1399rpm, Torque 41.9Nm, Tool wear 221min.
+Product M17609 (Type: M) failed. Failure types: . Conditions: Air temp 299.7K, Process temp 309.2K, Rotational speed 1685rpm, Torque 28.9Nm, Tool wear 179min.
+Product L49941 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.8K, Process temp 309.3K, Rotational speed 1299rpm, Torque 65.1Nm, Tool wear 212min.
+Product L50038 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.5K, Process temp 309.3K, Rotational speed 1417rpm, Torque 51.5Nm, Tool wear 231min.
+Product H32278 (Type: H) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.6K, Process temp 309.4K, Rotational speed 1380rpm, Torque 47.6Nm, Tool wear 246min.
+Product M17739 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 300.6K, Process temp 309.4K, Rotational speed 1367rpm, Torque 63.2Nm, Tool wear 45min.
+Product M17801 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.7K, Process temp 309.6K, Rotational speed 1996rpm, Torque 19.8Nm, Tool wear 203min.
+Product H32414 (Type: H) failed. Failure types: Power Failure. Conditions: Air temp 300.5K, Process temp 309.8K, Rotational speed 1324rpm, Torque 72.8Nm, Tool wear 159min.
+Product L50199 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.5K, Process temp 309.8K, Rotational speed 1379rpm, Torque 54.2Nm, Tool wear 207min.
+Product H32554 (Type: H) failed. Failure types: Power Failure. Conditions: Air temp 300.4K, Process temp 309.9K, Rotational speed 2563rpm, Torque 12.8Nm, Tool wear 81min.
+Product M18096 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 300.8K, Process temp 309.4K, Rotational speed 1342rpm, Torque 62.4Nm, Tool wear 113min.
+Product L50446 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.3K, Process temp 310.1K, Rotational speed 1269rpm, Torque 56.8Nm, Tool wear 195min.
+Product L50530 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.4K, Process temp 310.8K, Rotational speed 1285rpm, Torque 62.6Nm, Tool wear 183min.
+Product L50536 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.6K, Process temp 310.8K, Rotational speed 1355rpm, Torque 57.8Nm, Tool wear 195min.
+Product L50549 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 301.5K, Process temp 310.9K, Rotational speed 2760rpm, Torque 8.0Nm, Tool wear 15min.
+Product M18317 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 301.5K, Process temp 310.4K, Rotational speed 2639rpm, Torque 12.0Nm, Tool wear 21min.
+Product L50708 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.0K, Process temp 310.9K, Rotational speed 1378rpm, Torque 53.1Nm, Tool wear 212min.
+Product L50709 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 301.9K, Process temp 310.9K, Rotational speed 1567rpm, Torque 39.0Nm, Tool wear 214min.
+Product L50759 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 301.8K, Process temp 310.6K, Rotational speed 2672rpm, Torque 11.8Nm, Tool wear 124min.
+Product L50791 (Type: L) failed. Failure types: Tool Wear Failure, Random Failure. Conditions: Air temp 301.7K, Process temp 310.9K, Rotational speed 1405rpm, Torque 46.4Nm, Tool wear 207min.
+Product L50864 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.0K, Process temp 311.2K, Rotational speed 1270rpm, Torque 65.3Nm, Tool wear 182min.
+Product L50875 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 302.2K, Process temp 311.3K, Rotational speed 1530rpm, Torque 37.3Nm, Tool wear 207min.
+Product L50940 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.3K, Process temp 310.9K, Rotational speed 1377rpm, Torque 46.8Nm, Tool wear 166min.
+Product L50967 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.3K, Process temp 310.8K, Rotational speed 1377rpm, Torque 47.3Nm, Tool wear 22min.
+Product L50973 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.3K, Process temp 310.9K, Rotational speed 1379rpm, Torque 49.3Nm, Tool wear 34min.
+Product M18666 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.3K, Process temp 310.9K, Rotational speed 1360rpm, Torque 44.0Nm, Tool wear 67min.
+Product M18674 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310.6K, Rotational speed 1326rpm, Torque 59.1Nm, Tool wear 88min.
+Product H33243 (Type: H) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.3K, Process temp 310.9K, Rotational speed 1366rpm, Torque 48.4Nm, Tool wear 130min.
+Product L51034 (Type: L) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 302.4K, Process temp 311K, Rotational speed 1338rpm, Torque 67.6Nm, Tool wear 194min.
+Product H33279 (Type: H) failed. Failure types: Tool Wear Failure. Conditions: Air temp 302.6K, Process temp 311.5K, Rotational speed 1629rpm, Torque 34.4Nm, Tool wear 228min.
+Product M18727 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 302.7K, Process temp 311.6K, Rotational speed 2709rpm, Torque 9.7Nm, Tool wear 2min.
+Product L51108 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 302.6K, Process temp 311.5K, Rotational speed 1442rpm, Torque 59.8Nm, Tool wear 169min.
+Product M18795 (Type: M) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.6K, Process temp 311.6K, Rotational speed 1227rpm, Torque 68.2Nm, Tool wear 187min.
+Product L51123 (Type: L) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 302.3K, Process temp 311.4K, Rotational speed 1333rpm, Torque 66.7Nm, Tool wear 205min.
+Product L51182 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 302.1K, Process temp 311.2K, Rotational speed 1454rpm, Torque 59.2Nm, Tool wear 153min.
+Product M18884 (Type: M) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.1K, Process temp 311K, Rotational speed 1351rpm, Torque 60.3Nm, Tool wear 207min.
+Product L51212 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.0K, Process temp 310.8K, Rotational speed 1383rpm, Torque 50.3Nm, Tool wear 231min.
+Product L51214 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 302.0K, Process temp 310.8K, Rotational speed 1615rpm, Torque 29.0Nm, Tool wear 235min.
+Product M18904 (Type: M) failed. Failure types: . Conditions: Air temp 301.9K, Process temp 310.9K, Rotational speed 1419rpm, Torque 47.7Nm, Tool wear 20min.
+Product L51228 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 301.9K, Process temp 311K, Rotational speed 2691rpm, Torque 12.1Nm, Tool wear 31min.
+Product L51251 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 301.9K, Process temp 310.6K, Rotational speed 1331rpm, Torque 68.6Nm, Tool wear 85min.
+Product H33492 (Type: H) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310.7K, Rotational speed 1294rpm, Torque 62.4Nm, Tool wear 101min.
+Product L51260 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.0K, Process temp 310.4K, Rotational speed 1357rpm, Torque 58.0Nm, Tool wear 108min.
+Product L51261 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.0K, Process temp 310.4K, Rotational speed 1336rpm, Torque 58.2Nm, Tool wear 110min.
+Product L51267 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.9K, Process temp 310.4K, Rotational speed 1376rpm, Torque 54.9Nm, Tool wear 126min.
+Product L51276 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.9K, Process temp 310.4K, Rotational speed 1370rpm, Torque 51.7Nm, Tool wear 153min.
+Product L51297 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.9K, Process temp 310.5K, Rotational speed 1340rpm, Torque 55.7Nm, Tool wear 204min.
+Product L51299 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310.7K, Rotational speed 1325rpm, Torque 45.1Nm, Tool wear 208min.
+Product M18980 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310.7K, Rotational speed 1376rpm, Torque 46.3Nm, Tool wear 210min.
+Product M18981 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310.7K, Rotational speed 1364rpm, Torque 47.8Nm, Tool wear 213min.
+Product L51310 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.9K, Process temp 310.4K, Rotational speed 1286rpm, Torque 62.8Nm, Tool wear 22min.
+Product L51318 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.7K, Process temp 310.2K, Rotational speed 1311rpm, Torque 57.4Nm, Tool wear 40min.
+Product L51320 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.7K, Process temp 310.2K, Rotational speed 1331rpm, Torque 61.2Nm, Tool wear 47min.
+Product M19011 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.9K, Process temp 310.4K, Rotational speed 1373rpm, Torque 48.0Nm, Tool wear 73min.
+Product M19013 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.0K, Process temp 310.4K, Rotational speed 1212rpm, Torque 55.6Nm, Tool wear 79min.
+Product L51335 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.0K, Process temp 310.5K, Rotational speed 1370rpm, Torque 44.4Nm, Tool wear 85min.
+Product L51337 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.0K, Process temp 310.5K, Rotational speed 1263rpm, Torque 60.6Nm, Tool wear 90min.
+Product L51344 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.2K, Process temp 310.6K, Rotational speed 1346rpm, Torque 47.5Nm, Tool wear 109min.
+Product M19030 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.2K, Process temp 310.6K, Rotational speed 1355rpm, Torque 51.5Nm, Tool wear 126min.
+Product M19033 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.2K, Process temp 310.6K, Rotational speed 1346rpm, Torque 49.2Nm, Tool wear 134min.
+Product L51359 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.9K, Rotational speed 1349rpm, Torque 46.1Nm, Tool wear 148min.
+Product L51362 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.7K, Rotational speed 1362rpm, Torque 54.8Nm, Tool wear 155min.
+Product L51364 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.2K, Process temp 310.6K, Rotational speed 1334rpm, Torque 53.2Nm, Tool wear 159min.
+Product L51365 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.2K, Process temp 310.6K, Rotational speed 1348rpm, Torque 48.4Nm, Tool wear 161min.
+Product M19067 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 302.3K, Process temp 310.9K, Rotational speed 1710rpm, Torque 30.4Nm, Tool wear 218min.
+Product L51391 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310.7K, Rotational speed 1314rpm, Torque 52.8Nm, Tool wear 8min.
+Product L51405 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310.7K, Rotational speed 1359rpm, Torque 49.3Nm, Tool wear 41min.
+Product L51427 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.6K, Process temp 311K, Rotational speed 1369rpm, Torque 60.0Nm, Tool wear 93min.
+Product L51429 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.5K, Process temp 310.9K, Rotational speed 1330rpm, Torque 56.9Nm, Tool wear 97min.
+Product H33665 (Type: H) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.5K, Process temp 310.9K, Rotational speed 1356rpm, Torque 55.5Nm, Tool wear 101min.
+Product M19113 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.6K, Process temp 311K, Rotational speed 1329rpm, Torque 48.6Nm, Tool wear 111min.
+Product L51434 (Type: L) failed. Failure types: Heat Dissipation Failure, Power Failure. Conditions: Air temp 302.6K, Process temp 311K, Rotational speed 1284rpm, Torque 68.0Nm, Tool wear 114min.
+Product M19118 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.7K, Process temp 311.1K, Rotational speed 1297rpm, Torque 60.7Nm, Tool wear 125min.
+Product L51450 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.6K, Process temp 310.9K, Rotational speed 1331rpm, Torque 52.0Nm, Tool wear 154min.
+Product L51459 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.0K, Process temp 310.1K, Rotational speed 1361rpm, Torque 45.4Nm, Tool wear 174min.
+Product L51462 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.9K, Process temp 309.9K, Rotational speed 1374rpm, Torque 48.5Nm, Tool wear 180min.
+Product M19143 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.8K, Process temp 309.9K, Rotational speed 1334rpm, Torque 61.0Nm, Tool wear 182min.
+Product L51465 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.7K, Process temp 309.9K, Rotational speed 1317rpm, Torque 49.0Nm, Tool wear 187min.
+Product M19152 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 301.8K, Process temp 310.1K, Rotational speed 2372rpm, Torque 13.9Nm, Tool wear 205min.
+Product L51476 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 301.8K, Process temp 310.2K, Rotational speed 2825rpm, Torque 5.8Nm, Tool wear 215min.
+Product L51487 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.4K, Process temp 309.9K, Rotational speed 1259rpm, Torque 63.9Nm, Tool wear 20min.
+Product L51503 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.8K, Process temp 310.3K, Rotational speed 1341rpm, Torque 50.5Nm, Tool wear 64min.
+Product L51506 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.6K, Process temp 310.1K, Rotational speed 1362rpm, Torque 55.8Nm, Tool wear 70min.
+Product L51508 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 301.6K, Process temp 310.1K, Rotational speed 1326rpm, Torque 48.2Nm, Tool wear 77min.
+Product M19202 (Type: M) failed. Failure types: Heat Dissipation Failure, Power Failure. Conditions: Air temp 301.7K, Process temp 309.8K, Rotational speed 1284rpm, Torque 68.2Nm, Tool wear 111min.
+Product M19213 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 302.0K, Process temp 309.7K, Rotational speed 1386rpm, Torque 62.7Nm, Tool wear 142min.
+Product H33769 (Type: H) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.0K, Process temp 309.8K, Rotational speed 1280rpm, Torque 57.3Nm, Tool wear 147min.
+Product M19221 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310.1K, Rotational speed 1379rpm, Torque 48.2Nm, Tool wear 166min.
+Product L51550 (Type: L) failed. Failure types: Heat Dissipation Failure, Overstrain Failure. Conditions: Air temp 302.0K, Process temp 309.9K, Rotational speed 1308rpm, Torque 57.6Nm, Tool wear 197min.
+Product L51563 (Type: L) failed. Failure types: Heat Dissipation Failure, Overstrain Failure. Conditions: Air temp 301.7K, Process temp 309.5K, Rotational speed 1298rpm, Torque 65.5Nm, Tool wear 229min.
+Product L51565 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 301.8K, Process temp 309.7K, Rotational speed 1442rpm, Torque 45.3Nm, Tool wear 233min.
+Product M19249 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.1K, Process temp 310K, Rotational speed 1355rpm, Torque 45.1Nm, Tool wear 6min.
+Product M19251 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.2K, Process temp 310.1K, Rotational speed 1368rpm, Torque 51.6Nm, Tool wear 12min.
+Product L51580 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.3K, Process temp 310.1K, Rotational speed 1353rpm, Torque 50.9Nm, Tool wear 36min.
+Product L51585 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.2K, Rotational speed 1331rpm, Torque 45.5Nm, Tool wear 53min.
+Product L51586 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.5K, Process temp 310.3K, Rotational speed 1326rpm, Torque 58.5Nm, Tool wear 55min.
+Product M19269 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.1K, Rotational speed 1358rpm, Torque 54.6Nm, Tool wear 61min.
+Product L51597 (Type: L) failed. Failure types: Heat Dissipation Failure, Power Failure. Conditions: Air temp 302.6K, Process temp 310.4K, Rotational speed 1365rpm, Torque 66.8Nm, Tool wear 80min.
+Product M19279 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 302.6K, Process temp 310.2K, Rotational speed 2676rpm, Torque 10.8Nm, Tool wear 84min.
+Product L51601 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.6K, Process temp 310.2K, Rotational speed 1325rpm, Torque 62.4Nm, Tool wear 92min.
+Product M19287 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.1K, Rotational speed 1379rpm, Torque 48.9Nm, Tool wear 107min.
+Product L51615 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.3K, Process temp 310.1K, Rotational speed 1321rpm, Torque 52.7Nm, Tool wear 134min.
+Product L51621 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.5K, Process temp 310.2K, Rotational speed 1329rpm, Torque 50.6Nm, Tool wear 148min.
+Product L51628 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.3K, Rotational speed 1374rpm, Torque 51.2Nm, Tool wear 163min.
+Product M19309 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.3K, Rotational speed 1378rpm, Torque 54.3Nm, Tool wear 165min.
+Product L51642 (Type: L) failed. Failure types: Heat Dissipation Failure, Overstrain Failure. Conditions: Air temp 302.7K, Process temp 310.5K, Rotational speed 1263rpm, Torque 67.8Nm, Tool wear 197min.
+Product L51649 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 302.7K, Process temp 310.5K, Rotational speed 1446rpm, Torque 40.9Nm, Tool wear 211min.
+Product L51655 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.7K, Process temp 310.5K, Rotational speed 1351rpm, Torque 41.8Nm, Tool wear 10min.
+Product H33894 (Type: H) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.7K, Process temp 310.4K, Rotational speed 1305rpm, Torque 55.2Nm, Tool wear 20min.
+Product L51675 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.6K, Process temp 310.4K, Rotational speed 1359rpm, Torque 57.2Nm, Tool wear 67min.
+Product L51681 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.5K, Process temp 310.2K, Rotational speed 1307rpm, Torque 54.0Nm, Tool wear 86min.
+Product L51690 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.2K, Rotational speed 1346rpm, Torque 62.4Nm, Tool wear 106min.
+Product M19387 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.5K, Rotational speed 1372rpm, Torque 45.7Nm, Tool wear 144min.
+Product M19393 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.3K, Rotational speed 1375rpm, Torque 52.5Nm, Tool wear 161min.
+Product L51716 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.4K, Process temp 310.2K, Rotational speed 1351rpm, Torque 45.1Nm, Tool wear 168min.
+Product L51724 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.5K, Process temp 310.4K, Rotational speed 1349rpm, Torque 55.1Nm, Tool wear 187min.
+Product M19416 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.7K, Process temp 310.6K, Rotational speed 1349rpm, Torque 51.2Nm, Tool wear 6min.
+Product L51738 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.7K, Process temp 310.7K, Rotational speed 1369rpm, Torque 47.5Nm, Tool wear 11min.
+Product H33979 (Type: H) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.7K, Process temp 310.8K, Rotational speed 1275rpm, Torque 55.0Nm, Tool wear 25min.
+Product L51750 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.8K, Process temp 310.9K, Rotational speed 1312rpm, Torque 52.2Nm, Tool wear 40min.
+Product L51759 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.0K, Process temp 311.2K, Rotational speed 1374rpm, Torque 48.2Nm, Tool wear 65min.
+Product L51776 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.0K, Process temp 311.2K, Rotational speed 1361rpm, Torque 47.6Nm, Tool wear 106min.
+Product L51780 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.0K, Process temp 311K, Rotational speed 1359rpm, Torque 44.2Nm, Tool wear 115min.
+Product M19461 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.0K, Process temp 311.1K, Rotational speed 1372rpm, Torque 54.3Nm, Tool wear 117min.
+Product L51791 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.0K, Process temp 311.3K, Rotational speed 1365rpm, Torque 56.2Nm, Tool wear 146min.
+Product M19478 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.0K, Process temp 311.3K, Rotational speed 1335rpm, Torque 53.6Nm, Tool wear 164min.
+Product L51800 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.1K, Process temp 311.3K, Rotational speed 1336rpm, Torque 52.6Nm, Tool wear 172min.
+Product L51801 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.0K, Process temp 311.2K, Rotational speed 1341rpm, Torque 51.0Nm, Tool wear 174min.
+Product M19492 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 302.9K, Process temp 311.2K, Rotational speed 1330rpm, Torque 53.7Nm, Tool wear 200min.
+Product L51822 (Type: L) failed. Failure types: Heat Dissipation Failure, Overstrain Failure. Conditions: Air temp 303.2K, Process temp 311.4K, Rotational speed 1238rpm, Torque 54.6Nm, Tool wear 226min.
+Product L51823 (Type: L) failed. Failure types: Heat Dissipation Failure, Overstrain Failure. Conditions: Air temp 303.2K, Process temp 311.4K, Rotational speed 1324rpm, Torque 54.2Nm, Tool wear 228min.
+Product L51826 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 303.3K, Process temp 311.4K, Rotational speed 1497rpm, Torque 46.0Nm, Tool wear 234min.
+Product L51831 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.2K, Process temp 311.4K, Rotational speed 1349rpm, Torque 51.1Nm, Tool wear 9min.
+Product L51841 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.3K, Process temp 311.3K, Rotational speed 1350rpm, Torque 48.1Nm, Tool wear 32min.
+Product M19525 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.4K, Process temp 311.4K, Rotational speed 1307rpm, Torque 54.0Nm, Tool wear 44min.
+Product M19529 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.3K, Process temp 311.5K, Rotational speed 1373rpm, Torque 47.3Nm, Tool wear 60min.
+Product M19544 (Type: M) failed. Failure types: . Conditions: Air temp 303.6K, Process temp 311.8K, Rotational speed 1421rpm, Torque 44.8Nm, Tool wear 101min.
+Product L51882 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.6K, Process temp 311.8K, Rotational speed 1222rpm, Torque 66.8Nm, Tool wear 148min.
+Product L51898 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.3K, Process temp 311.6K, Rotational speed 1337rpm, Torque 56.8Nm, Tool wear 187min.
+Product M19580 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.4K, Process temp 311.7K, Rotational speed 1353rpm, Torque 44.1Nm, Tool wear 192min.
+Product L51903 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.4K, Process temp 311.8K, Rotational speed 1366rpm, Torque 50.9Nm, Tool wear 200min.
+Product M19587 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.4K, Process temp 311.8K, Rotational speed 1341rpm, Torque 47.0Nm, Tool wear 210min.
+Product L51909 (Type: L) failed. Failure types: Heat Dissipation Failure, Overstrain Failure. Conditions: Air temp 303.4K, Process temp 311.8K, Rotational speed 1306rpm, Torque 61.0Nm, Tool wear 215min.
+Product L51911 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.3K, Process temp 311.6K, Rotational speed 1301rpm, Torque 45.1Nm, Tool wear 219min.
+Product M19597 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.2K, Process temp 311.5K, Rotational speed 1336rpm, Torque 58.2Nm, Tool wear 2min.
+Product L51919 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.2K, Process temp 311.4K, Rotational speed 1351rpm, Torque 53.8Nm, Tool wear 8min.
+Product L51928 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.2K, Process temp 311.2K, Rotational speed 1363rpm, Torque 46.7Nm, Tool wear 29min.
+Product L51935 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.4K, Process temp 311.7K, Rotational speed 1295rpm, Torque 51.3Nm, Tool wear 51min.
+Product L51939 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.5K, Process temp 311.6K, Rotational speed 1361rpm, Torque 46.5Nm, Tool wear 62min.
+Product H34175 (Type: H) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.7K, Process temp 311.9K, Rotational speed 1332rpm, Torque 52.7Nm, Tool wear 66min.
+Product M19622 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 303.7K, Process temp 312K, Rotational speed 2663rpm, Torque 11.4Nm, Tool wear 71min.
+Product L51948 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.6K, Process temp 312K, Rotational speed 1309rpm, Torque 52.9Nm, Tool wear 86min.
+Product L51950 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.5K, Process temp 311.9K, Rotational speed 1344rpm, Torque 49.3Nm, Tool wear 93min.
+Product H34192 (Type: H) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.6K, Process temp 312.2K, Rotational speed 1371rpm, Torque 54.6Nm, Tool wear 112min.
+Product L51994 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 303.4K, Process temp 311.8K, Rotational speed 1401rpm, Torque 53.0Nm, Tool wear 208min.
+Product L51996 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 303.4K, Process temp 312K, Rotational speed 1521rpm, Torque 35.9Nm, Tool wear 215min.
+Product L52011 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.5K, Process temp 312K, Rotational speed 1366rpm, Torque 54.5Nm, Tool wear 30min.
+Product L52013 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.4K, Process temp 311.9K, Rotational speed 1377rpm, Torque 41.6Nm, Tool wear 34min.
+Product L52016 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.3K, Process temp 311.8K, Rotational speed 1315rpm, Torque 62.0Nm, Tool wear 42min.
+Product L52020 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.4K, Process temp 311.9K, Rotational speed 1298rpm, Torque 63.9Nm, Tool wear 59min.
+Product M19704 (Type: M) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.4K, Process temp 311.8K, Rotational speed 1316rpm, Torque 50.9Nm, Tool wear 69min.
+Product L52031 (Type: L) failed. Failure types: Heat Dissipation Failure. Conditions: Air temp 303.7K, Process temp 312.1K, Rotational speed 1363rpm, Torque 51.8Nm, Tool wear 90min.
+Product L52100 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 303.4K, Process temp 312.2K, Rotational speed 1337rpm, Torque 69.4Nm, Tool wear 52min.
+Product L52116 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 303.5K, Process temp 312.4K, Rotational speed 1284rpm, Torque 70.6Nm, Tool wear 94min.
+Product L52156 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 303.7K, Process temp 312.7K, Rotational speed 1359rpm, Torque 56.8Nm, Tool wear 194min.
+Product L52164 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 303.8K, Process temp 313.1K, Rotational speed 1256rpm, Torque 58.7Nm, Tool wear 213min.
+Product L52168 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 303.8K, Process temp 313.1K, Rotational speed 2497rpm, Torque 13.0Nm, Tool wear 5min.
+Product M19857 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 303.6K, Process temp 312.8K, Rotational speed 2659rpm, Torque 11.4Nm, Tool wear 26min.
+Product H34462 (Type: H) failed. Failure types: Power Failure. Conditions: Air temp 304.0K, Process temp 313.2K, Rotational speed 1271rpm, Torque 68.6Nm, Tool wear 161min.
+Product L52241 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 304.0K, Process temp 312.9K, Rotational speed 1363rpm, Torque 62.5Nm, Tool wear 200min.
+Product L52321 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 304.4K, Process temp 313.7K, Rotational speed 1509rpm, Torque 35.0Nm, Tool wear 205min.
+Product L52399 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 303.8K, Process temp 313K, Rotational speed 1365rpm, Torque 59.9Nm, Tool wear 205min.
+Product M20169 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 303.9K, Process temp 313.2K, Rotational speed 1422rpm, Torque 48.0Nm, Tool wear 215min.
+Product M20194 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 303.4K, Process temp 312.6K, Rotational speed 2706rpm, Torque 9.8Nm, Tool wear 65min.
+Product M20254 (Type: M) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 302.8K, Process temp 312.3K, Rotational speed 1262rpm, Torque 70.5Nm, Tool wear 234min.
+Product H34813 (Type: H) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.8K, Process temp 312.4K, Rotational speed 1411rpm, Torque 53.8Nm, Tool wear 246min.
+Product L52580 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.7K, Process temp 312.4K, Rotational speed 1477rpm, Torque 46.3Nm, Tool wear 251min.
+Product M20261 (Type: M) failed. Failure types: Tool Wear Failure, Overstrain Failure. Conditions: Air temp 302.6K, Process temp 312.3K, Rotational speed 1454rpm, Torque 54.8Nm, Tool wear 253min.
+Product L52668 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.7K, Process temp 312.2K, Rotational speed 1450rpm, Torque 52.1Nm, Tool wear 213min.
+Product L52670 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 302.6K, Process temp 312.1K, Rotational speed 1288rpm, Torque 68.5Nm, Tool wear 0min.
+Product M20396 (Type: M) failed. Failure types: . Conditions: Air temp 302.3K, Process temp 311.8K, Rotational speed 1363rpm, Torque 54.0Nm, Tool wear 119min.
+Product M20475 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 303.0K, Process temp 312.2K, Rotational speed 1257rpm, Torque 71.3Nm, Tool wear 122min.
+Product L52797 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 303.1K, Process temp 312.4K, Rotational speed 1404rpm, Torque 61.5Nm, Tool wear 127min.
+Product L52886 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 302.4K, Process temp 311.9K, Rotational speed 1290rpm, Torque 70.0Nm, Tool wear 139min.
+Product L52914 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 302.3K, Process temp 311.8K, Rotational speed 1369rpm, Torque 56.2Nm, Tool wear 208min.
+Product H35323 (Type: H) failed. Failure types: Tool Wear Failure, Power Failure, Overstrain Failure. Conditions: Air temp 300.7K, Process temp 310.2K, Rotational speed 1364rpm, Torque 65.3Nm, Tool wear 208min.
+Product L53121 (Type: L) failed. Failure types: . Conditions: Air temp 300.6K, Process temp 310.7K, Rotational speed 1438rpm, Torque 48.5Nm, Tool wear 78min.
+Product M20859 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.4K, Process temp 310.2K, Rotational speed 1671rpm, Torque 30.5Nm, Tool wear 234min.
+Product L53204 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 300.7K, Process temp 310.9K, Rotational speed 1356rpm, Torque 65.3Nm, Tool wear 66min.
+Product L53258 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.8K, Process temp 310.7K, Rotational speed 1339rpm, Torque 59.1Nm, Tool wear 203min.
+Product L53333 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.0K, Process temp 311.1K, Rotational speed 1236rpm, Torque 64.4Nm, Tool wear 177min.
+Product L53339 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.0K, Process temp 311K, Rotational speed 1399rpm, Torque 58.0Nm, Tool wear 190min.
+Product L53352 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.8K, Process temp 310.6K, Rotational speed 1577rpm, Torque 37.9Nm, Tool wear 227min.
+Product L53358 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 301.1K, Process temp 310.9K, Rotational speed 1282rpm, Torque 67.9Nm, Tool wear 10min.
+Product L53428 (Type: L) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 300.8K, Process temp 310.1K, Rotational speed 1405rpm, Torque 61.2Nm, Tool wear 189min.
+Product L53435 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.0K, Process temp 310.5K, Rotational speed 1379rpm, Torque 57.3Nm, Tool wear 204min.
+Product L53436 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 301.0K, Process temp 310.6K, Rotational speed 1493rpm, Torque 37.8Nm, Tool wear 206min.
+Product H35754 (Type: H) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.5K, Process temp 309.9K, Rotational speed 1397rpm, Torque 45.9Nm, Tool wear 210min.
+Product H35833 (Type: H) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.3K, Process temp 309.9K, Rotational speed 1394rpm, Torque 46.7Nm, Tool wear 210min.
+Product L53658 (Type: L) failed. Failure types: . Conditions: Air temp 300.5K, Process temp 309.8K, Rotational speed 1663rpm, Torque 29.1Nm, Tool wear 145min.
+Product L53677 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.8K, Process temp 309.9K, Rotational speed 1312rpm, Torque 65.3Nm, Tool wear 192min.
+Product L53705 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 301.1K, Process temp 310.4K, Rotational speed 1312rpm, Torque 73.6Nm, Tool wear 49min.
+Product M21400 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 301.4K, Process temp 310.7K, Rotational speed 1368rpm, Torque 63.7Nm, Tool wear 92min.
+Product M21478 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 301.6K, Process temp 310.6K, Rotational speed 1309rpm, Torque 65.8Nm, Tool wear 75min.
+Product L53853 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.6K, Process temp 310.7K, Rotational speed 1380rpm, Torque 51.8Nm, Tool wear 216min.
+Product M21538 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 301.5K, Process temp 310.7K, Rotational speed 1336rpm, Torque 65.6Nm, Tool wear 0min.
+Product L53939 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 301.7K, Process temp 311K, Rotational speed 1441rpm, Torque 44.3Nm, Tool wear 208min.
+Product M21659 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 301.1K, Process temp 310.7K, Rotational speed 2636rpm, Torque 12.2Nm, Tool wear 100min.
+Product L54104 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 301.2K, Process temp 311.6K, Rotational speed 1461rpm, Torque 52.9Nm, Tool wear 208min.
+Product L54112 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 300.8K, Process temp 311.4K, Rotational speed 1322rpm, Torque 67.2Nm, Tool wear 18min.
+Product L54170 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 300.7K, Process temp 311.1K, Rotational speed 2478rpm, Torque 13.4Nm, Tool wear 170min.
+Product L54191 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 300.5K, Process temp 310.5K, Rotational speed 2633rpm, Torque 12.2Nm, Tool wear 17min.
+Product L54263 (Type: L) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 300.7K, Process temp 310.4K, Rotational speed 1416rpm, Torque 61.8Nm, Tool wear 209min.
+Product L54267 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.6K, Process temp 310.3K, Rotational speed 1648rpm, Torque 30.5Nm, Tool wear 217min.
+Product L54347 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.3K, Process temp 310.3K, Rotational speed 1362rpm, Torque 60.3Nm, Tool wear 206min.
+Product L54460 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 299.9K, Process temp 310.2K, Rotational speed 1288rpm, Torque 69.6Nm, Tool wear 62min.
+Product M22286 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.0K, Process temp 311.4K, Rotational speed 1692rpm, Torque 29.0Nm, Tool wear 216min.
+Product L54689 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.6K, Process temp 311.9K, Rotational speed 1372rpm, Torque 60.1Nm, Tool wear 212min.
+Product L54690 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.5K, Process temp 311.8K, Rotational speed 1524rpm, Torque 38.9Nm, Tool wear 214min.
+Product L54716 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 300.1K, Process temp 311.3K, Rotational speed 2579rpm, Torque 12.5Nm, Tool wear 64min.
+Product M22424 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 300.3K, Process temp 311.2K, Rotational speed 1381rpm, Torque 65.2Nm, Tool wear 136min.
+Product L54749 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 300.2K, Process temp 311K, Rotational speed 1255rpm, Torque 71.8Nm, Tool wear 149min.
+Product M22451 (Type: M) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.5K, Process temp 311.1K, Rotational speed 1296rpm, Torque 61.3Nm, Tool wear 202min.
+Product L54773 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.5K, Process temp 311.2K, Rotational speed 1270rpm, Torque 67.5Nm, Tool wear 208min.
+Product L54849 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.7K, Process temp 311.8K, Rotational speed 1336rpm, Torque 58.4Nm, Tool wear 189min.
+Product M22547 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.7K, Process temp 311.7K, Rotational speed 2097rpm, Torque 18.9Nm, Tool wear 232min.
+Product L54936 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.5K, Process temp 311.8K, Rotational speed 1368rpm, Torque 57.9Nm, Tool wear 191min.
+Product L54939 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.4K, Process temp 311.8K, Rotational speed 1272rpm, Torque 59.2Nm, Tool wear 198min.
+Product L54943 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 300.4K, Process temp 311.6K, Rotational speed 1200rpm, Torque 76.6Nm, Tool wear 3min.
+Product M22709 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.3K, Process temp 311.7K, Rotational speed 1374rpm, Torque 47.9Nm, Tool wear 222min.
+Product L55064 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 300.8K, Process temp 312.4K, Rotational speed 1465rpm, Torque 59.1Nm, Tool wear 91min.
+Product L55106 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.7K, Process temp 311.9K, Rotational speed 1335rpm, Torque 57.1Nm, Tool wear 194min.
+Product M22857 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 301.0K, Process temp 312.2K, Rotational speed 2710rpm, Torque 9.7Nm, Tool wear 143min.
+Product L55206 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 300.7K, Process temp 311.9K, Rotational speed 1399rpm, Torque 50.2Nm, Tool wear 222min.
+Product M22971 (Type: M) failed. Failure types: Tool Wear Failure. Conditions: Air temp 300.4K, Process temp 311.8K, Rotational speed 1553rpm, Torque 33.1Nm, Tool wear 209min.
+Product L55372 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.6K, Process temp 310.9K, Rotational speed 1229rpm, Torque 65.2Nm, Tool wear 209min.
+Product L55375 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.4K, Process temp 310.8K, Rotational speed 1376rpm, Torque 53.9Nm, Tool wear 215min.
+Product L55379 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 299.2K, Process temp 310.7K, Rotational speed 1737rpm, Torque 27.0Nm, Tool wear 225min.
+Product M23105 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 299.0K, Process temp 310.3K, Rotational speed 1303rpm, Torque 68.6Nm, Tool wear 111min.
+Product M23167 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 298.7K, Process temp 310.1K, Rotational speed 1402rpm, Torque 69.7Nm, Tool wear 64min.
+Product L55537 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 298.5K, Process temp 309.5K, Rotational speed 1385rpm, Torque 46.3Nm, Tool wear 203min.
+Product L55578 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.5K, Process temp 309.7K, Rotational speed 2617rpm, Torque 12.1Nm, Tool wear 102min.
+Product L55617 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.7K, Process temp 309.8K, Rotational speed 1181rpm, Torque 65.9Nm, Tool wear 203min.
+Product L55686 (Type: L) failed. Failure types: . Conditions: Air temp 298.4K, Process temp 309.6K, Rotational speed 1710rpm, Torque 27.3Nm, Tool wear 163min.
+Product M23442 (Type: M) failed. Failure types: Power Failure. Conditions: Air temp 297.5K, Process temp 308.1K, Rotational speed 1334rpm, Torque 72.0Nm, Tool wear 151min.
+Product L55788 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.4K, Process temp 308.4K, Rotational speed 1369rpm, Torque 50.6Nm, Tool wear 220min.
+Product L55789 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 297.4K, Process temp 308.3K, Rotational speed 1475rpm, Torque 40.5Nm, Tool wear 222min.
+Product L55870 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 297.1K, Process temp 308.5K, Rotational speed 1323rpm, Torque 44.4Nm, Tool wear 207min.
+Product M23706 (Type: M) failed. Failure types: Tool Wear Failure, Overstrain Failure. Conditions: Air temp 297.4K, Process temp 308.8K, Rotational speed 1325rpm, Torque 62.4Nm, Tool wear 204min.
+Product M23786 (Type: M) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 297.3K, Process temp 308.3K, Rotational speed 1459rpm, Torque 59.6Nm, Tool wear 207min.
+Product M23874 (Type: M) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.2K, Process temp 308.1K, Rotational speed 1340rpm, Torque 61.3Nm, Tool wear 207min.
+Product L56195 (Type: L) failed. Failure types: . Conditions: Air temp 297.2K, Process temp 308.1K, Rotational speed 1431rpm, Torque 49.7Nm, Tool wear 210min.
+Product L56196 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 297.3K, Process temp 308.2K, Rotational speed 1396rpm, Torque 52.7Nm, Tool wear 212min.
+Product L56198 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 297.3K, Process temp 308.1K, Rotational speed 1615rpm, Torque 35.4Nm, Tool wear 217min.
+Product L56264 (Type: L) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 297.2K, Process temp 307.9K, Rotational speed 1326rpm, Torque 75.4Nm, Tool wear 172min.
+Product L56354 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 297.8K, Process temp 308.9K, Rotational speed 1871rpm, Torque 25.6Nm, Tool wear 200min.
+Product L56355 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 297.8K, Process temp 309K, Rotational speed 1403rpm, Torque 64.2Nm, Tool wear 0min.
+Product L56594 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.1K, Process temp 308.6K, Rotational speed 1354rpm, Torque 53.9Nm, Tool wear 207min.
+Product L56673 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.1K, Process temp 309.8K, Rotational speed 1398rpm, Torque 55.4Nm, Tool wear 217min.
+Product L56756 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 299.6K, Process temp 310.7K, Rotational speed 1922rpm, Torque 23.3Nm, Tool wear 205min.
+Product L56793 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 299.0K, Process temp 310.2K, Rotational speed 1377rpm, Torque 62.5Nm, Tool wear 92min.
+Product L56833 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.0K, Process temp 309.9K, Rotational speed 1373rpm, Torque 55.7Nm, Tool wear 201min.
+Product L56834 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.1K, Process temp 310K, Rotational speed 1367rpm, Torque 56.3Nm, Tool wear 203min.
+Product L56839 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.9K, Process temp 309.8K, Rotational speed 1287rpm, Torque 61.9Nm, Tool wear 216min.
+Product L56843 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.1K, Process temp 310.1K, Rotational speed 1435rpm, Torque 48.8Nm, Tool wear 229min.
+Product L56844 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.1K, Process temp 310.2K, Rotational speed 1317rpm, Torque 54.8Nm, Tool wear 231min.
+Product L56847 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 299.2K, Process temp 310.3K, Rotational speed 1352rpm, Torque 48.9Nm, Tool wear 238min.
+Product L56938 (Type: L) failed. Failure types: Tool Wear Failure. Conditions: Air temp 298.6K, Process temp 309.8K, Rotational speed 2271rpm, Torque 16.2Nm, Tool wear 218min.
+Product L56944 (Type: L) failed. Failure types: Power Failure. Conditions: Air temp 298.5K, Process temp 309.5K, Rotational speed 1294rpm, Torque 66.7Nm, Tool wear 12min.
+Product L57002 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.5K, Process temp 309.4K, Rotational speed 1360rpm, Torque 60.9Nm, Tool wear 187min.
+Product L57010 (Type: L) failed. Failure types: Overstrain Failure. Conditions: Air temp 298.3K, Process temp 309.3K, Rotational speed 1337rpm, Torque 56.1Nm, Tool wear 206min.
+Product L57154 (Type: L) failed. Failure types: Power Failure, Overstrain Failure. Conditions: Air temp 298.6K, Process temp 308.2K, Rotational speed 1361rpm, Torque 68.2Nm, Tool wear 172min.
